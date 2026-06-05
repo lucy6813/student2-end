@@ -2,7 +2,7 @@ package dto;
 
 //Data Transfer Odject
 public class StudentDto{
-			
+		//수정파일	
 	private String name;
 	private int age;
 	private double height;
